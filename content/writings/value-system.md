@@ -7,11 +7,11 @@ featured: true
 
 One concept connects perception, culture, politics, industry, and finance: value. Each domain performs one job in relation to value.
 
-Value starts in perception: something has to be sensed and felt before anyone can want it. Culture defines value, and politics organizes those definitions into a system of priorities and rules. Industry creates value, and finance exchanges it.
+Value starts in perception: something has to be sensed and felt before anyone can want it. Culture defines value, and industry creates it. Finance exchanges value, and politics orders it into a system of priorities and rules.
 
 ## Two pairs
 
-After the start come two pairs. Culture and politics decide what value is and which values come first, while industry and finance produce that value and move it.
+After the start come two pairs. Culture and industry define and create value, while finance and politics exchange it and order it.
 
 ## A cosmos
 

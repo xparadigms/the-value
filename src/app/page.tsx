@@ -58,19 +58,19 @@ export default function Home() {
               One concept connects perception, culture, politics, industry, and finance: <strong>value</strong>. Each domain performs one job in relation to value.
             </p>
             <p>
-              Value starts in perception. Something has to be sensed and felt before anyone can want it. Culture turns those feelings into shared definitions of value, and politics organizes the definitions into a system of priorities and rules. Industry creates value, and finance exchanges it.
+              Value starts in perception. Something has to be sensed and felt before anyone can want it. Culture turns those feelings into shared definitions of value, and industry creates what the definitions call for. Finance exchanges value between groups, and politics orders it into a system of priorities and rules.
             </p>
             <p>
-              After the start come two pairs. Culture and politics decide what value is and which values come first, while industry and finance produce that value and move it. Delivered value is perceived again, and the cycle restarts.
+              After the start come two pairs. Culture and industry form value: one defines it and the other creates it. Finance and politics connect and order it: one exchanges value between groups and the other ranks which value comes first. Delivered value is perceived again, and the cycle restarts.
             </p>
           </Prose>
 
-          <Card eyebrow="The start and two pairs" caption="Every domain does one job. Perception opens the space; the pairs meet where politics governs industry.">
+          <Card eyebrow="The start and two pairs" caption="Every domain does one job. Perception opens the space; the pairs meet where created value is exchanged.">
             <Steps
               items={[
                 { kick: "THE START", title: "Perceive value", text: "Perception is the space where anything can appear: what the senses take in, and how it feels." },
-                { kick: "PAIR ONE", title: "Define and rank value", text: "Culture says what people want. Politics decides which wants come first and writes the rules." },
-                { kick: "PAIR TWO", title: "Create and move value", text: "Industry produces what the culture values. Finance issues, moves, and regulates it across people and time." },
+                { kick: "PAIR ONE", title: "Define and create value", text: "Culture says what people want, the energy that gathers matter. Industry forms it into goods, services, and firms." },
+                { kick: "PAIR TWO", title: "Exchange and order value", text: "Finance opens channels that move value between groups and across time. Politics ranks which values come first and writes the rules." },
               ]}
             />
           </Card>
@@ -94,7 +94,7 @@ export default function Home() {
           <Prose>
             <p>The five domains answer five questions about value. Each one relies on a different form of trust and fails in a different way.</p>
           </Prose>
-          <Card eyebrow="Five domains compared" caption="Perception is the start. Culture and politics form the first pair; industry and finance form the second.">
+          <Card eyebrow="Five domains compared" caption="Perception is the start. Culture and industry form the first pair; finance and politics form the second.">
             <CompareTable />
           </Card>
           <Prose>
