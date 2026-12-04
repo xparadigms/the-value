@@ -81,9 +81,9 @@ export const DOMAINS: Domain[] = [
     color: "var(--color-blue)",
     analogy: {
       layer: "system",
-      name: "Control",
-      line: "How energy is ranked over time",
-      text: "The system ranks the energy and controls it over time. It decides which wants come first, sets the rules they move under, and shifts as support moves.",
+      name: "Order",
+      line: "Which energy ranks first",
+      text: "The system is the order of energy. It ranks which wants come first, sets the rules they move under, and reorders them over time as support shifts.",
     },
     site: {
       name: "The Value System",

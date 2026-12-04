@@ -15,7 +15,7 @@ After the start come two pairs. Culture and politics decide what value is and wh
 
 ## A cosmos
 
-Picture value as a cosmos. Perception is space, where things could exist. Definition is energy, the drive that gathers matter into groups. Creation is the molecules that form inside them. Exchange is the bridges that open channels between groups. The system ranks the energy and controls it over time.
+Picture value as a cosmos. Perception is space, where things could exist. Definition is energy, the drive that gathers matter into groups. Creation is the molecules that form inside them. Exchange is the bridges that open channels between groups. The system is order: it ranks the energy and reorders it over time.
 
 ## Credit
 

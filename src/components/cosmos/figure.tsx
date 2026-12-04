@@ -2,7 +2,7 @@ import type { Domain, Layer } from "@/data/site";
 import { Cosmos } from "./lazy";
 
 type Vec3 = [number, number, number];
-/** Where the camera sits for each layer: wide for space, close in for molecules, high above for control. */
+/** Where the camera sits for each layer: wide for space, close in for molecules, high above for order. */
 const FRAMES: Record<Layer, { camera: Vec3; target: Vec3 }> = {
   space: { camera: [0, 2.6, 16], target: [0, 0, 0] },
   energy: { camera: [-0.6, 1.3, 7.6], target: [-1.1, -0.1, 0.3] },

@@ -18,7 +18,7 @@ export default function Home() {
           </H2>
           <Prose>
             <p>
-              Picture value as a cosmos. <strong>Perception</strong> is space, where things could exist. <strong>Definition</strong> is energy, the drive that gathers matter into groups. <strong>Creation</strong> is the molecules that form inside them. <strong>Exchange</strong> is the bridges that open channels between groups. The <strong>system</strong> ranks the energy and controls it over time.
+              Picture value as a cosmos. <strong>Perception</strong> is space, where things could exist. <strong>Definition</strong> is energy, the drive that gathers matter into groups. <strong>Creation</strong> is the molecules that form inside them. <strong>Exchange</strong> is the bridges that open channels between groups. The <strong>system</strong> is order: it ranks the energy and reorders it over time.
             </p>
           </Prose>
         </div>
