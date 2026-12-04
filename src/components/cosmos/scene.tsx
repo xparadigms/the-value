@@ -18,7 +18,7 @@ import { glowTexture, nebulaTexture, rng } from "./textures";
  *   Energy     definition: clouds that drive value and gather molecules into groups
  *   Molecules  creation:   value that has formed, bonded inside each cloud
  *   Bridges    exchange:   channels of light carrying pulses between groups
- *   Control    system:     the plane below ranks each cloud's energy, and the ranks shift over time
+ *   Order      system:     the plane below ranks each cloud's energy, and the ranks shift over time
  */
 
 type Cluster = { pos: [number, number, number]; radius: number; color: string; base: number; phase: number };
@@ -508,7 +508,7 @@ function Bridges() {
   );
 }
 
-/* --------------------------------------------------------------- Control */
+/* ----------------------------------------------------------------- Order */
 
 function SystemPlane() {
   const world = useWorld();
