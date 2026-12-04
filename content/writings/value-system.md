@@ -1,17 +1,21 @@
 ---
 title: Value System
 date: 2026-11-27
-dek: How culture, politics, industry, and finance are connected through one concept, value. The working thesis behind this site.
+dek: How perception, culture, politics, industry, and finance are connected through one concept, value. The working thesis behind this site.
 featured: true
 ---
 
-One concept connects culture, politics, industry, and finance: value. Each domain performs one job in relation to value.
+One concept connects perception, culture, politics, industry, and finance: value. Each domain performs one job in relation to value.
 
-Culture defines value, and politics organizes those definitions into a system of priorities and rules. Industry creates value, and finance exchanges it.
+Value starts in perception: something has to be sensed and felt before anyone can want it. Culture defines value, and politics organizes those definitions into a system of priorities and rules. Industry creates value, and finance exchanges it.
 
 ## Two pairs
 
-The four domains form two pairs. Culture and politics decide what value is and which values come first, while industry and finance produce that value and move it.
+After the start come two pairs. Culture and politics decide what value is and which values come first, while industry and finance produce that value and move it.
+
+## A cosmos
+
+Picture value as a cosmos. Perception is space, where things could exist. Definition is energy, the drive that gathers matter into groups. Creation is the molecules that form inside them. Exchange is the bridges that open channels between groups. The system ranks the energy and controls it over time.
 
 ## Credit
 

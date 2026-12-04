@@ -1,27 +1,53 @@
 import type { FlowChart } from "@/components/flow";
 
-export const FOUR_DOMAINS: FlowChart = {
-  id: "f-four",
-  eyebrow: "The four domains",
-  viewBox: "0 0 980 262",
-  aria: "Culture informs politics, politics governs industry, industry feeds finance, and delivered value reshapes what people want.",
+export const FIVE_DOMAINS: FlowChart = {
+  id: "f-five",
+  eyebrow: "The five domains",
+  viewBox: "0 0 1240 262",
+  aria: "Perception grounds culture, culture informs politics, politics governs industry, industry feeds finance, and delivered value is perceived again.",
   caption:
-    "Culture and politics settle what counts as value. Industry and finance create and move it, and delivered value changes what people want next.",
+    "Perception is the start: what can be sensed can be valued. Culture and politics settle what counts as value, industry and finance create and move it, and delivered value is perceived again.",
   groups: [
-    { x: 8, y: 44, w: 444, h: 134, label: "Pair one: define and rank value" },
-    { x: 528, y: 44, w: 444, h: 134, label: "Pair two: create and move value" },
+    { x: 8, y: 44, w: 184, h: 134, label: "The start" },
+    { x: 288, y: 44, w: 424, h: 134, label: "Pair one: define and rank value" },
+    { x: 808, y: 44, w: 424, h: 134, label: "Pair two: create and move value" },
   ],
   nodes: [
-    { x: 20, y: 70, eye: "Value Definition", title: "Culture", sub: "Wants and needs", href: "/culture" },
-    { x: 280, y: 70, eye: "Value System", title: "Politics", sub: "Priorities and rules", href: "/politics" },
-    { x: 540, y: 70, eye: "Value Creation", title: "Industry", sub: "Rising productivity", href: "/industry" },
-    { x: 800, y: 70, eye: "Value Exchange", title: "Finance", sub: "Issue, move, regulate", href: "/finance" },
+    { x: 20, y: 70, eye: "Value Perception", title: "Perception", sub: "Sensing and feeling", href: "/perception" },
+    { x: 300, y: 70, eye: "Value Definition", title: "Culture", sub: "Wants and needs", href: "/culture" },
+    { x: 540, y: 70, eye: "Value System", title: "Politics", sub: "Priorities and rules", href: "/politics" },
+    { x: 820, y: 70, eye: "Value Creation", title: "Industry", sub: "Rising productivity", href: "/industry" },
+    { x: 1060, y: 70, eye: "Value Exchange", title: "Finance", sub: "Issue, move, regulate", href: "/finance" },
   ],
   edges: [
-    { d: "M185 111 L273 111", label: "informs", lx: 229, ly: 99 },
-    { d: "M445 111 L533 111", label: "governs", lx: 489, ly: 99 },
-    { d: "M705 111 L793 111", label: "feeds", lx: 749, ly: 99 },
-    { d: "M880 157 L880 232 L100 232 L100 160", label: "delivered value reshapes wants", lx: 490, ly: 236, kind: "accent" },
+    { d: "M185 111 L293 111", label: "grounds", lx: 239, ly: 99 },
+    { d: "M465 111 L533 111", label: "informs", lx: 499, ly: 99 },
+    { d: "M705 111 L813 111", label: "governs", lx: 759, ly: 99 },
+    { d: "M985 111 L1053 111", label: "feeds", lx: 1019, ly: 99 },
+    { d: "M1140 157 L1140 232 L100 232 L100 160", label: "delivered value is perceived again", lx: 620, ly: 236, kind: "accent" },
+  ],
+};
+
+export const MOMENT_OF_PERCEPTION: FlowChart = {
+  id: "f-perception",
+  eyebrow: "One moment of perception",
+  viewBox: "0 0 980 200",
+  aria: "A stimulus meets a sense, contact becomes feeling, feeling is recognized as a known thing, and recognition turns into wanting, which culture then defines as value.",
+  caption:
+    "Buddhism names the steps contact, feeling, perception and craving; neuroscience names them transduction, valence, recognition and wanting. Loose parallels, not identities. Wanting is where value begins.",
+  nodes: [
+    { x: 10, y: 30, w: 140, eye: "Space", title: "Stimulus", sub: "Sense meets object", variant: "muted" },
+    { x: 215, y: 30, w: 140, eye: "Contact", title: "Signal", sub: "Transduction" },
+    { x: 420, y: 30, w: 140, eye: "Feeling", title: "Tone", sub: "Pleasant or painful" },
+    { x: 625, y: 30, w: 140, eye: "Perception", title: "Recognition", sub: "A known kind" },
+    { x: 830, y: 30, w: 140, eye: "Craving", title: "Wanting", sub: "Where value starts", variant: "filled" },
+  ],
+  edges: [
+    { d: "M155 71 L208 71", label: "meets", lx: 181.5, ly: 59 },
+    { d: "M360 71 L413 71", label: "feels", lx: 386.5, ly: 59 },
+    { d: "M565 71 L618 71", label: "marks", lx: 591.5, ly: 59 },
+    { d: "M770 71 L823 71", label: "pulls", lx: 796.5, ly: 59 },
+    { d: "M900 117 L900 170 L80 170 L80 120", label: "what is wanted shapes what is noticed", lx: 490, ly: 174, kind: "accent" },
   ],
 };
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CosmosFigure } from "@/components/cosmos/figure";
 import { Flow } from "@/components/flow";
 import { Card, H2, Page, PageHeader, Pager, Prose, SiteCard, Steps, Toc } from "@/components/ui";
 import { NEW_VALUE } from "@/data/charts";
@@ -12,6 +13,7 @@ export default function IndustryPage() {
   return (
     <Page>
       <PageHeader dot={d.color} eyebrow={`${d.idx} · Industry`} title="Value Creation" lede="Industry is where value is created. People and firms combine labor, capital, and knowledge to produce what the culture has defined as valuable." />
+      <CosmosFigure d={d} />
       <Toc
         items={[
           { id: "where-value-is-made", label: "Where Value Is Made" },

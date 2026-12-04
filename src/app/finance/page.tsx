@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CosmosFigure } from "@/components/cosmos/figure";
 import { Flow } from "@/components/flow";
 import { Card, H2, Page, PageHeader, Pager, Prose, SiteCard, Steps, Toc } from "@/components/ui";
 import { FINANCE_MOVES } from "@/data/charts";
@@ -12,6 +13,7 @@ export default function FinancePage() {
   return (
     <Page>
       <PageHeader dot={d.color} eyebrow={`${d.idx} · Finance`} title="Value Exchange" lede="Finance makes value flow. It builds the infrastructure and marketplaces that issue, move, and regulate value." />
+      <CosmosFigure d={d} />
       <Toc
         items={[
           { id: "three-verbs", label: "Issue, Move, Regulate" },

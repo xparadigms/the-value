@@ -41,7 +41,7 @@ export function Footer() {
         <div>
           <p className="t-eyebrow text-ink-3">Sites</p>
           <ul className="mt-3 space-y-2">
-            {DOMAINS.filter((d) => d.site).map((d) => (
+            {DOMAINS.map((d) => (
               <li key={d.slug}>
                 <a href={d.site!.url} target="_blank" rel="noreferrer" className="t-b2 inline-flex items-center gap-2 text-ink-2 hover:text-ink">
                   <span className="size-1.5 rounded-full" style={{ background: d.color }} />
