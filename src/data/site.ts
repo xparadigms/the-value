@@ -69,32 +69,8 @@ export const DOMAINS: Domain[] = [
     },
   },
   {
-    slug: "politics",
-    idx: "03",
-    domain: "Politics",
-    role: "Value System",
-    label: "System",
-    short: "Priorities and rules",
-    question: "Which values come first, and under which rules?",
-    trust: "Support and credibility",
-    failure: "Support is withdrawn",
-    color: "var(--color-blue)",
-    analogy: {
-      layer: "system",
-      name: "Order",
-      line: "Which energy ranks first",
-      text: "The system is the order of energy. It ranks which wants come first, sets the rules they move under, and reorders them over time as support shifts.",
-    },
-    site: {
-      name: "The Value System",
-      url: "https://politics.heechangkang.org/",
-      host: "politics.heechangkang.org",
-      blurb: "Every country's political system: who holds power, how coalitions form, and what each state promises to deliver.",
-    },
-  },
-  {
     slug: "industry",
-    idx: "04",
+    idx: "03",
     domain: "Industry",
     role: "Value Creation",
     label: "Creation",
@@ -118,7 +94,7 @@ export const DOMAINS: Domain[] = [
   },
   {
     slug: "finance",
-    idx: "05",
+    idx: "04",
     domain: "Finance",
     role: "Value Exchange",
     label: "Exchange",
@@ -140,6 +116,30 @@ export const DOMAINS: Domain[] = [
       blurb: "An interactive map of the financial system by function: how value is issued, how it flows, and how it is regulated.",
     },
   },
+  {
+    slug: "politics",
+    idx: "05",
+    domain: "Politics",
+    role: "Value System",
+    label: "System",
+    short: "Priorities and rules",
+    question: "Which values come first, and under which rules?",
+    trust: "Support and credibility",
+    failure: "Support is withdrawn",
+    color: "var(--color-blue)",
+    analogy: {
+      layer: "system",
+      name: "Order",
+      line: "Which energy ranks first",
+      text: "The system is the order of energy. It ranks which wants come first, sets the rules they move under, and reorders them over time as support shifts.",
+    },
+    site: {
+      name: "The Value System",
+      url: "https://politics.heechangkang.org/",
+      host: "politics.heechangkang.org",
+      blurb: "Every country's political system: who holds power, how coalitions form, and what each state promises to deliver.",
+    },
+  },
 ];
 
 export const domain = (slug: Domain["slug"]) => DOMAINS.find((d) => d.slug === slug)!;
@@ -153,8 +153,8 @@ export const NAV_START: NavItem = navItem(domain("perception"));
 
 /** Then two pairs, named by the role each plays with value. */
 export const NAV_PAIRS: { label: string; items: NavItem[] }[] = [
-  { label: "Define and rank value", items: [navItem(domain("culture")), navItem(domain("politics"))] },
-  { label: "Create and move value", items: [navItem(domain("industry")), navItem(domain("finance"))] },
+  { label: "Define and create value", items: [navItem(domain("culture")), navItem(domain("industry"))] },
+  { label: "Exchange and order value", items: [navItem(domain("finance")), navItem(domain("politics"))] },
 ];
 
 /** Credit sits apart: the mechanism common to politics and finance. */

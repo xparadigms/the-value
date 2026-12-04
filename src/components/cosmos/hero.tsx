@@ -37,7 +37,7 @@ export function CosmosHero() {
                 {active.analogy.text}
               </p>
             ) : (
-              <p className="t-b2 text-white/45">Space, energy, order, molecules, bridges. Pick a layer to isolate it; drag to turn the cosmos.</p>
+              <p className="t-b2 text-white/45">Space, energy, molecules, bridges, order. Pick a layer to isolate it; drag to turn the cosmos.</p>
             )}
           </div>
           <div role="radiogroup" aria-label="Layers" className="no-scrollbar pointer-events-auto -mx-4 mt-4 flex gap-2 overflow-x-auto px-4 md:mx-0 md:grid md:grid-cols-5 md:overflow-visible md:px-0">

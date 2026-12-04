@@ -3,28 +3,28 @@ import type { FlowChart } from "@/components/flow";
 export const FIVE_DOMAINS: FlowChart = {
   id: "f-five",
   eyebrow: "The five domains",
-  viewBox: "0 0 1240 262",
-  aria: "Perception grounds culture, culture informs politics, politics governs industry, industry feeds finance, and delivered value is perceived again.",
+  viewBox: "0 0 1280 262",
+  aria: "Perception grounds culture, culture forms industry, industry's value flows into finance, finance is ranked by politics, and delivered value is perceived again.",
   caption:
-    "Perception is the start: what can be sensed can be valued. Culture and politics settle what counts as value, industry and finance create and move it, and delivered value is perceived again.",
+    "Perception is the start: what can be sensed can be valued. Culture and industry define and create value, finance and politics exchange and order it, and delivered value is perceived again.",
   groups: [
     { x: 8, y: 44, w: 184, h: 134, label: "The start" },
-    { x: 288, y: 44, w: 424, h: 134, label: "Pair one: define and rank value" },
-    { x: 808, y: 44, w: 424, h: 134, label: "Pair two: create and move value" },
+    { x: 288, y: 44, w: 444, h: 134, label: "Pair one: define and create value" },
+    { x: 828, y: 44, w: 444, h: 134, label: "Pair two: exchange and order value" },
   ],
   nodes: [
     { x: 20, y: 70, eye: "Value Perception", title: "Perception", sub: "Sensing and feeling", href: "/perception" },
     { x: 300, y: 70, eye: "Value Definition", title: "Culture", sub: "Wants and needs", href: "/culture" },
-    { x: 540, y: 70, eye: "Value System", title: "Politics", sub: "Priorities and rules", href: "/politics" },
-    { x: 820, y: 70, eye: "Value Creation", title: "Industry", sub: "Rising productivity", href: "/industry" },
-    { x: 1060, y: 70, eye: "Value Exchange", title: "Finance", sub: "Issue, move, regulate", href: "/finance" },
+    { x: 560, y: 70, eye: "Value Creation", title: "Industry", sub: "Rising productivity", href: "/industry" },
+    { x: 840, y: 70, eye: "Value Exchange", title: "Finance", sub: "Issue, move, regulate", href: "/finance" },
+    { x: 1100, y: 70, eye: "Value System", title: "Politics", sub: "Priorities and rules", href: "/politics" },
   ],
   edges: [
     { d: "M185 111 L293 111", label: "grounds", lx: 239, ly: 99 },
-    { d: "M465 111 L533 111", label: "informs", lx: 499, ly: 99 },
-    { d: "M705 111 L813 111", label: "governs", lx: 759, ly: 99 },
-    { d: "M985 111 L1053 111", label: "feeds", lx: 1019, ly: 99 },
-    { d: "M1140 157 L1140 232 L100 232 L100 160", label: "delivered value is perceived again", lx: 620, ly: 236, kind: "accent" },
+    { d: "M465 111 L553 111", label: "forms", lx: 509, ly: 99 },
+    { d: "M725 111 L833 111", label: "flows into", lx: 779, ly: 99 },
+    { d: "M1005 111 L1093 111", label: "ranked by", lx: 1049, ly: 99 },
+    { d: "M1180 157 L1180 232 L100 232 L100 160", label: "delivered value is perceived again", lx: 640, ly: 236, kind: "accent" },
   ],
 };
 
