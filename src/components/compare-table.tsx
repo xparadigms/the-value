@@ -4,10 +4,10 @@ import { DOMAINS } from "@/data/site";
 export function CompareTable() {
   return (
     <div className="no-scrollbar mt-3 overflow-x-auto">
-      <table className="w-full min-w-[680px] border-collapse">
+      <table className="w-full min-w-[760px] border-collapse">
         <thead>
           <tr>
-            {["Domain", "Role", "Question it answers", "Form of trust", "Sign of failure"].map((h) => (
+            {["Domain", "Role", "Analogy", "Question it answers", "Form of trust", "Sign of failure"].map((h) => (
               <th key={h} className="t-eyebrow border-b border-line py-2.5 pr-3 text-left text-ink-3">
                 {h}
               </th>
@@ -24,6 +24,7 @@ export function CompareTable() {
                 </Link>
               </td>
               <td className="py-3.5 pr-3 align-top text-blue">{d.role}</td>
+              <td className="py-3.5 pr-3 align-top text-ink">{d.analogy.name}</td>
               <td className="py-3.5 pr-3 align-top text-ink-2">{d.question}</td>
               <td className="py-3.5 pr-3 align-top text-ink-2">{d.trust}</td>
               <td className="py-3.5 pr-3 align-top text-ink-2">{d.failure}</td>

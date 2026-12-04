@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Card, H2, Page, PageHeader, Pager, Prose, Steps, Toc } from "@/components/ui";
+import { CosmosFigure } from "@/components/cosmos/figure";
+import { Card, H2, Page, PageHeader, Pager, Prose, SiteCard, Steps, Toc } from "@/components/ui";
 import { domain } from "@/data/site";
 
 export const metadata: Metadata = { title: "Culture: Value Definition" };
@@ -9,7 +10,8 @@ const d = domain("culture");
 export default function CulturePage() {
   return (
     <Page>
-      <PageHeader dot={d.color} eyebrow={`${d.idx} · Culture`} title="Value Definition" lede="Value is what people want and need. Culture is the shared answer a society gives to that question." />
+      <PageHeader dot={d.color} eyebrow={`${d.idx} · Culture`} title="Value Definition" lede="Value is what people want and need. Culture is the shared answer a society gives to that question: the energy that drives value." />
+      <CosmosFigure d={d} />
       <Toc
         items={[
           { id: "what-culture-does", label: "What Culture Does" },
@@ -58,6 +60,7 @@ export default function CulturePage() {
         />
       </Card>
 
+      <SiteCard d={d} />
       <Pager href="/culture" />
     </Page>
   );

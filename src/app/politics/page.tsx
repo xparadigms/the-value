@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CosmosFigure } from "@/components/cosmos/figure";
 import { Flow } from "@/components/flow";
 import { H2, Page, PageHeader, Pager, Prose, SiteCard, Toc } from "@/components/ui";
 import { CULTURE_TO_POLITICS } from "@/data/charts";
@@ -12,6 +13,7 @@ export default function PoliticsPage() {
   return (
     <Page>
       <PageHeader dot={d.color} eyebrow={`${d.idx} · Politics`} title="Value System" lede="Politics ranks a society's competing definitions of value, writes the rules of exchange, and chooses a direction." />
+      <CosmosFigure d={d} />
       <Toc
         items={[
           { id: "ranking-values", label: "Ranking Values" },

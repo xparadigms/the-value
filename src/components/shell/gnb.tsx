@@ -6,7 +6,7 @@ import { motion } from "motion/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { CREDIT, DOMAINS, WRITINGS, NAV_PAIRS, type NavItem } from "@/data/site";
+import { CREDIT, DOMAINS, NAV_PAIRS, NAV_START, WRITINGS, type NavItem } from "@/data/site";
 import { LogoMark } from "./logo";
 import { ThemeToggle } from "./theme-toggle";
 
@@ -46,10 +46,12 @@ function NavLink({ item, id }: { item: NavItem; id: string }) {
 
 const Divider = () => <span aria-hidden className="mx-2 h-5 w-px shrink-0 bg-line-strong" />;
 
-/** The two pairs: Definition, System // Creation, Exchange. */
+/** Perception // Definition, System // Creation, Exchange. */
 function PairLinks({ id }: { id: string }) {
   return (
     <>
+      <NavLink item={NAV_START} id={id} />
+      <Divider />
       {NAV_PAIRS.map((pair, i) => (
         <div key={pair.label} className="flex items-center">
           {i > 0 && <Divider />}
@@ -120,7 +122,7 @@ function SitesMenu() {
           transition={{ duration: 0.3, ease: EASE_ENTER }}
           className="absolute right-0 top-11 z-50 w-[320px] rounded-[16px] bg-surface p-1.5 shadow-[0_0_0_1px_var(--tds-line),0_12px_32px_rgb(0_0_0/0.12)]"
         >
-          {DOMAINS.filter((d) => d.site).map((d) => (
+          {DOMAINS.map((d) => (
             <a key={d.slug} role="menuitem" onClick={() => setOpen(false)} href={d.site!.url} target="_blank" rel="noreferrer" className="group flex gap-3 rounded-[12px] p-3 hover:bg-control">
               <span className="mt-1.5 size-2 shrink-0 rounded-full" style={{ background: d.color }} />
               <span className="min-w-0 flex-1">
